@@ -1,0 +1,63 @@
+{
+	"id": "uk",
+	"name": "UK Map",
+	"title": "UK Map",
+	"description": "Interactive, clickable map of the UK: 12 regions plus Ireland. Colors, links and tooltips per region, with a visual editor, Gutenberg block and shortcode.",
+	"areaNoun": "region",
+	"areaNounPlural": "regions",
+	"minEngine": "1.2.7",
+	"product": "uk-map",
+	"prefix": "wpmp-uk-map",
+	"channels": [
+		"site",
+		"premium",
+		"wporg"
+	],
+	"slugs": {
+		"site": "interactive-uk-map",
+		"premium": "uk-map",
+		"wporg": "interactive-uk-regional-map"
+	},
+	"names": {
+		"site": "UK Map - Free",
+		"premium": "UK Map - Premium",
+		"wporg": "UK Map - ORG"
+	},
+	"demoUrl": "https://www.wpmapplugins.com/interactive-uk-map-wordpress-plugin.html",
+	"premiumUrl": "https://www.wpmapplugins.com/interactive-uk-map-wordpress-plugin.html",
+	"creditUrl": "https://www.wpmapplugins.com/interactive-uk-map-wordpress-plugin.html",
+	"tags": [
+		"map",
+		"uk map",
+		"interactive map",
+		"clickable map"
+	],
+	"defaults": {
+		"fill": "#E0F3FF",
+		"hover": "#8FBEE8",
+		"border": "#6B8B9E",
+		"label": "#335577",
+		"labelHover": "#113E6B",
+		"lakes": "#66CCFF",
+		"inactive": "#EEEEEE"
+	},
+	"changelog": [
+		{
+			"version": "3.1.4",
+			"all": [
+				"Updated map artwork and labels; simplified edition names and editor labels.",
+				"Optional maximum height for portrait maps, centered without changing the available page width."
+			],
+			"premium": [
+				"Premium replaces Free or ORG while keeping maps and settings; inherited credit link is off by default."
+			]
+		},
+		{
+			"version": "3.1.3",
+			"all": [
+				"Rebuilt on the shared WP Map Plugins engine: 13-area UK map with Ireland as a clickable area (not the old 4 UK nations plus Ireland regional map), new visual editor, drafts, block, Elementor widget, CSV/JSON import-export, and mobile tap behavior. Old regional settings and [ukr_map] are not imported.",
+				"Shared engine 1.2.6 refresh and final map artwork; generated leader lines disabled."
+			]
+		}
+	]
+}
